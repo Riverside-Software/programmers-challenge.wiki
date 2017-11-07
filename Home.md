@@ -10,7 +10,7 @@ On top of your peers’ recognition, prizes will be offered by Riverside Softwar
 
 Contestants should register themselves by emailing a player name to i-want-to-participate@pugchallenge.eu. This is required to be able to test and partipate in the contest. Your player name is also your team name. The challenge is open to anyone - even DBA's.
 
-Entries **must** be written **completely** in ABL. Calling out to external non-ABL services is cheating. Submissions may be made until **17:00 local time on Thursday 16th November, 2017**. The knockout rounds will start shortly thereafter. The knockout brackets and scores will be displayed in a prominent location at the event.
+Entries **must** be written **completely** in ABL. Calling out to external non-ABL services is cheating. Submissions may be made until **17:00 local time on Thursday November 16th, 2017**. The knockout rounds will start shortly thereafter. The knockout brackets and scores will be displayed in a prominent location at the event.
 
 Players will be randomly assigned a number once the submission deadline has passed, which will determine the starting pairs of games. If there is an uneven number of players, the lowest-numbered player will receive a bye.
 
@@ -32,10 +32,10 @@ The game server requires a team and a player name to enter a game. Teams are cre
 
 The API for interacting with the game server is described in [this document](pug_challenge_api.pdf).
 
-A template ABL program is available in case you don't feel like writing the state machine yourself. Feel free to use and modify it as you see fit. The program works as long as you fill in
-1. the values of the teamName, teamSecret and playerName variables, and
-2. the algorithm in the CalculateMove internal procedure
-3. and add the $DLC/[tty|gui]/netlib/OpenEdge.Net.pl library to your PROPATH.
+A [template ABL program](https://raw.githubusercontent.com/Riverside-Software/programmers-challenge/master/othello.p) is available in case you don't feel like writing the state machine yourself. Feel free to use and modify it as you see fit. The program works as long as you fill in
+1. the values of the `teamName`, `teamSecret` and `playerName` variables, and
+2. the algorithm in the `CalculateMove` internal procedure
+3. and add the `$DLC/[tty|gui]/netlib/OpenEdge.Net.pl` library to your PROPATH.
 
 ### Testing
 
@@ -43,18 +43,17 @@ Contestants will be granted admin rights to allow them to start and manage games
 
 Please note that all contestants will share a single game server for testing - please play nicely with your fellow contestants.
 
-More information about the running the Admin Client to allow testing is here .
+More information about the running the Admin Client to allow testing is [here](AdminClient).
 
 ## Contest rules
 
 * Entries must be written in ABL
-* Entries must be submitted in a zip file named <player>.zip . These must be emailed to challenge@pugchallenge.org
+* Entries must be submitted in a zip file named <player>.zip . These must be emailed to i-want-to-participate@pugchallenge.eu
 * The start program must be named othello.p and have no parameters (input or output).
 * ABL code will run in 11.7.0
 * Code will be run from a single PROPATH entry
 * The competition will add the OpenEdge.Net.pl library for an HTTP client
 * All ABL code should be self-contained and have no external dependencies (including OS dependencies). You can include any helper code you deem necessary
-
 
 ## The Game
 
