@@ -20,15 +20,15 @@ Once you've successfully logged, in you will see a list of games. In the testing
 
 [[ admin_games.png ]]
 
-Start a new game by clicking on the New Game button. Pick two players from the left-hand list. You can order them; the top player is given the dark/black disks and plays first.
+Start a new game by clicking on the **New Game** button. Pick two players from the left-hand list. You can order them; the top player is given the dark/black disks and plays first.
 
 Select a map (using the appropriate button). The zip file contains the tournament board called 8x8_center.txt. You can create your own boards of any size with any number of disks already placed, but you must have at least 2 disks for each player on the initial board.
 
-Now click Start game . Your screen should look similar to the screenshot below. The game is ready to begin now.
+Now click **Start game**. Your screen should look similar to the screenshot below. The game is ready to begin now.
 
 [[ admin_new_game.png ]]
 
-Click on the Resume Game button and the game will start. The game will continue until a player wins or loses.
+Click on the **Resume Game** button and the game will start. The game will continue until a player wins or loses.
 
 ### Notes
 
