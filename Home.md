@@ -107,12 +107,13 @@ The player that has the most disks on the board wins. In previous picture light 
 
 Points are cumulative during the competition.
 
-|| Points || Rule ||
-|| +3 || Three points for a win ||
-|| +1 || Bonus point for a whitewash (ie if opponent left without disks on board) ||
-|| +1 || One point for a draw (for each opponent) ||
-|| +0 || Zero points for a loss or technical loss ||
-|| -1 || One point deducted for a restart ||
+| Points | Rule |
+| :--------: | -------- |
+| +3 | Three points for a win |
+| +1 | Bonus point for a whitewash (ie if opponent left without disks on board) |
+| +1 | One point for a draw (for each opponent) |
+| +0 | Zero points for a loss or technical loss |
+| -1 | One point deducted for a restart |
 
 "Disk difference" will be measured and only used as a tie-breaker (if two or more players have the same number of points)
 1. The player with the biggest differential wins
