@@ -8,7 +8,7 @@ A web-based admin client would be an awesome thing to have .... just sayin' ...
 
 ### Installation
 
-Download the [archive](https://raw.githubusercontent.com/Riverside-Software/programmers-challenge/master/challenge_admin.zip) containing the admin client. Unzip it into a directory of your choosing.
+Download the [archive](https://raw.githubusercontent.com/Riverside-Software/programmers-challenge/master/AdminClient.zip) containing the admin client. Unzip it into a directory of your choosing.
 
 ### Usage
 
