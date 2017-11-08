@@ -22,7 +22,7 @@ Once you've successfully logged, in you will see a list of games. In the testing
 
 Start a new game by clicking on the **New Game** button. Pick two players from the left-hand list. You can order them; the top player is given the dark/black disks and plays first.
 
-Select a map (using the appropriate button). The zip file contains the tournament board called 8x8_center.txt. You can create your own boards of any size with any number of disks already placed, but you must have at least 2 disks for each player on the initial board.
+Select the [8x8 board](https://raw.githubusercontent.com/Riverside-Software/programmers-challenge/master/8x8_center.txt).
 
 Now click **Start game**. Your screen should look similar to the screenshot below. The game is ready to begin now.
 
