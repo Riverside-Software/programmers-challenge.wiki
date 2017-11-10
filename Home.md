@@ -30,7 +30,7 @@ The game server will be available for testing/dev purposes until submissions clo
 
 The game server requires a team and a player name to enter a game. Teams are created when players reqister; a team can play but any player name may be used for testing purposes. For the tournament only one entry per team is allowed (with any player name).
 
-The API for interacting with the game server is described in [this document](pug_challenge_api.pdf).
+The API for interacting with the game server is at the (game_api) page.
 
 A [template ABL program](https://raw.githubusercontent.com/Riverside-Software/programmers-challenge/master/othello.p) is available in case you don't feel like writing the state machine yourself. Feel free to use and modify it as you see fit. The program works as long as you fill in
 1. the values of the `teamName`, `teamSecret` and `playerName` variables, and
@@ -39,11 +39,13 @@ A [template ABL program](https://raw.githubusercontent.com/Riverside-Software/pr
 
 ### Testing
 
-Contestants will be granted admin rights to allow them to start and manage games on the game server. These admin rights will be revoked at the start of the competition.
+Contestants can use the game server for testing purposes. You can use manu different users (Username field) with a single same team/password.
 
-Please note that all contestants will share a single game server for testing - please play nicely with your fellow contestants.
+Please note that all contestants will share a single game server for testing - please play nicely with your fellow contestants. 
 
 More information about the running the Admin Client to allow testing is [here](AdminClient).
+
+Contestants can also use the [ABL dojo](http://abldojo.services.progress.com/) for testing their clients. The dojo has been updated to verison 11.7.1 and includes the `OpenEdge.Net.pl` procedure library.
 
 ## Contest rules
 
