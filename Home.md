@@ -30,7 +30,7 @@ The game server will be available for testing/dev purposes until submissions clo
 
 The game server requires a team and a player name to enter a game. Teams are created when players reqister; a team can play but any player name may be used for testing purposes. For the tournament only one entry per team is allowed (with any player name).
 
-The API for interacting with the game server is at the (game_api) page.
+The API for interacting with the game server is at the [API](game_api) page.
 
 A [template ABL program](https://raw.githubusercontent.com/Riverside-Software/programmers-challenge/master/othello.p) is available in case you don't feel like writing the state machine yourself. Feel free to use and modify it as you see fit. The program works as long as you fill in
 1. the values of the `teamName`, `teamSecret` and `playerName` variables, and
