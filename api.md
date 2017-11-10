@@ -268,7 +268,7 @@ There is no extra data returned with the common response data.
         }
 
 
-##CompleteLogin
+## CompleteLogin
 **Call link**   `/ClientService.svc/json/CompleteLogin`
 
 **HTTP method**	POST
@@ -321,7 +321,7 @@ There is no extra data returned with the common response data.
           "Status" : "AUTH"
         }
  
-##CreatePlayer
+## CreatePlayer
 **Call link**	`/ClientService.svc/json/CreatePlayer`
 
 **HTTP method**	POST
@@ -370,9 +370,9 @@ There is no extra data returned with the common response data.
           "PlayerId" : 0,
           "Message" : "GameLogic.AuthException: Stale session id. Relogin or stop.",
           "Status" : "AUTH"
-        }
+        } 
  
-##WaitGameStart
+## WaitGameStart
 **Call link**	`/ClientService.svc/json/WaitGameStart`
 
 **HTTP method**	POST
@@ -419,7 +419,7 @@ There is no extra data returned with the common response data.
           "Status" : "OK"
         }
  
-##WaitNextTurn
+## WaitNextTurn
 **Call link**	`/ClientService.svc/json/WaitNextTurn`
 
 **HTTP method**	POST
@@ -487,7 +487,7 @@ There is no extra data returned with the common response data.
         }
 
  
-##PerformMove
+## PerformMove
 **Call link**	`/ClientService.svc/json/PerformMove`
 
 **HTTP method**	POST
@@ -542,7 +542,7 @@ There is no extra data returned with the common response data.
           "Status" : "OK"
         }
  
-##GetPlayerView
+## GetPlayerView
 **Call link**	`/ClientService.svc/json/GetPlayerView`
 
 **HTTP method**	POST
@@ -631,7 +631,7 @@ There is no extra data returned with the common response data.
           "Status" : "OK"
         }
  
-##LeaveGame
+## LeaveGame
 **Call link**	`/ClientService.svc/json/LeaveGame`
 
 **HTTP method**	POST
@@ -670,6 +670,7 @@ There is no extra data returned with the common response data.
         }
 
 **Response examples**	
+
         {
           "Message" : null,
           "Status" : "OK"
