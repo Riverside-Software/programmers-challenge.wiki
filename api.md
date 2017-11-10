@@ -112,31 +112,32 @@ After method CompleteLogin call with proper ChallengeRequestCode SessionId will 
 NOTE: there are should be short period of time between InitLogin and CompleteLogin calls
 
  
-##Player initialisation
+## Player initialisation
 In order to play the game you need to create a player instance. The CreatePlayer method is used for this. Each player can participate in only one game at a time. 
 
-###Request data
+### Request data
 There are no extra properties / data request other than the common request data.
-###Response data
+### Response data
 The response will contain the common response data and an INTEGER PlayerId field which is used by the server to identify your TeamName / ClientName combination.
 
-##Waiting for game
+## Waiting for game
 Most of the client‘s time is spent waiting for game. To idle and wait for game WaitGameStart is called and results are tracked. WaitGameStart returns a GameId valueWaitGameStart have longer response, so there is no need to wait some time between this procedure calls.
-###Request data
+
+### Request data
 In addition to the common request data, the API expects a PlayerId property, containing your assigned Player id (from CreatePlayer call).
-###Response data
+### Response data
 In addition to the common response data, the API returns a GameId property, containing the current game a player is participating in. If the returned GameId equals -1, the game has not started yet and that the player should wait until it does. Any other integer value indicates that  game has started.
 
-##Wait for next turn
+## Wait for next turn
 Once a game has started, the application should switch into the move processing loop (see diagram above). In beginning of game and between turns synchronisation is required. For such purposes WaitNextTurn method is used.
 
-###Request data
+### Request data
 In addition to the common request data, the API expects 
 
 * _PlayerId_ – the value returned from during CreatePlayer method call. 
-* _RefTurn_ – the turn number; this is the turn which was completed on the previous time. In the begin of  each game or just right after application start this field should contain 0. Each next turn RefTurn counter should contain value returned by GetPlayerView call.
+* _RefTurn_ – the turn number; this is the turn which was completed on the previous time. In the begin of  each game or just right after application start this field should contain 0. Each next turn RefTurn counter should contain value returned by GetPlayerView call. 
 
-###Response data
+### Response data
 The WaitNextTurn API waits till the turn completes or a timeout reached. In addition to the
 common response data, the API returns to following fields
 
@@ -152,13 +153,14 @@ amount of points.
 * _YourTurn_ – LOGICAL value; shows it it is your turn or not. If it is your turn (YourTurn =
 true) then you should call PrepareMove method during this turn.
 
-#3Retriving game info
+## Retriving game info
 To get information about the current game, including a map of the board, call the GetPlayerView
 API.
-###Request data
+### Request data
 In addition to the common request data, the API expects a PlayerId property, containing your
 assigned player id (from CreatePlayer call).
-###Response data
+
+### Response data
 In addition to the common response data, the following fields are returned
 
 * _Index_ – your ID in this game (zero based INTEGER).
@@ -178,14 +180,14 @@ represents a position on the board
  * 0 represents the black disks
  * 1 represents white disks
 
-##PerformMove method
+## PerformMove method
 When the WaitNextTurn API indicates that it is your turn (via the YourTurn field), you should
 callthe PerformMove API. If situation there you do not have valid moves appear you should skip
 this move by caling PerformMove with Pass=true specified. If you do not skip moving, so it is the
 one of possible LOST conditions.
 IMPORTANT NOTE: the game server uses zero-based indexes (ie top left cell is {0, 0} )
 
-###Request data
+### Request data
 In addition to the common request data, the API expects
 
 * _PlayerId_ – your assigned player ID
@@ -193,25 +195,26 @@ In addition to the common request data, the API expects
 * _Pass_ – LOGICAL value ; TRUE if you want to pass/skip this move. If TRUE then the
 Row/Col values for your Turn must be 0, 0
 
-###Response data
+### Response data
 There are no values returned in addition to the common response data.
 
-##Leave game
+## Leave game
 Once the game completes (WaitNextTurn returns GameFinished=true), the player must leave
 the game. This done by LeaveGame method call.
 This method should be called to ensure which players are visible for server for the next game. If
 it is not then application will be disconnected from server and team will receive a technical
 LOST condition.
-###Request data
+
+### Request data
 In addition to the common request data, the API expects
 
 * _PlayerId_ – your assigned player ID
 
-###Response data
+### Response data
 There is no extra data returned with the common response data.
 
 # API description
-##InitLogin 
+## InitLogin 
 **Call link**  `/ClientService.svc/json/` 
 
 **HTTP method**  POST 
