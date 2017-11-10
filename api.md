@@ -170,15 +170,15 @@ PAUSE, FINISH
 _WaitNextTurn_ call).
 * _PlayerStates_ – an array of all participants‘ states. Each array entry is a name/value pair
 consisting of
- * _Condition_ – The current player state (PLAY, WON, LOST, DRAW)
- * _Comment_ – Optionally more details
+  * _Condition_ – The current player state (PLAY, WON, LOST, DRAW)
+  * _Comment_ – Optionally more details
 * _Map_ – the current game board, including all disk positions.
- * _Width, Height_ – INTEGER values representing the current board size.
-* _Rows_ – an array containing Height rows of Width characters. Each character
+  * _Width, Height_ – INTEGER values representing the current board size.
+  * _Rows_ – an array containing Height rows of Width characters. Each character
 represents a position on the board
- * `*` represents an empty cell
- * 0 represents the black disks
- * 1 represents white disks
+    * `*` represents an empty cell
+    * 0 represents the black disks
+    * 1 represents white disks
 
 ## PerformMove method
 When the WaitNextTurn API indicates that it is your turn (via the YourTurn field), you should
